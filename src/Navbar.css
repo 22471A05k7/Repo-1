@@ -1,0 +1,40 @@
+.navbar {
+  background: #0d5cac;
+  padding: 10px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 20px;
+  color: #fff;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  color: #ecf0f1;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav-links li a:hover {
+  color: #1abc9c;
+}
+
+
+.marquee-container {
+  flex: 1;
+  font-size: 18px;
+  color: white;
+  margin: 0 20px;
+  overflow: hidden;
+  min-width: 150px;  /* optional: prevents marquee from shrinking too much */
+}

@@ -1,0 +1,82 @@
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  background: #fff;
+  width: 280px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 12px;
+  transition: box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #2575fc;
+}
+
+.card p {
+  margin: 6px 0;
+  color: #444;
+}
+
+.cards-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 0;
+  list-style: none;
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+.cards-list li {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.cards-list li:hover {
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+
+.cards-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 20px;
+  list-style: none;
+  max-width: 700px;
+  margin: 20px auto;
+  background-color: #f0f4f8;  /* Light background color for the grid container */
+  border-radius: 12px;
+}
+
+.cards-list li {
+  background-color: #ffffff;  /* White background for each card */
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.cards-list li:hover {
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}

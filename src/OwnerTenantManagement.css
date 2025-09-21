@@ -1,0 +1,56 @@
+/* Container */
+form {
+  max-width: 400px;
+  margin: 20px auto;
+  background-color: #fefefe;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading */
+h3 {
+  text-align: center;
+  margin-bottom: 18px;
+  color: #222;
+  font-weight: 600;
+}
+
+/* Inputs and Select */
+input,
+select {
+  width: 100%;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+input:focus,
+select:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 5px #b3d4fc;
+}
+
+/* Button */
+button {
+  width: 100%;
+  background-color: #007bff;
+  color: white;
+  padding: 13px 0;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
